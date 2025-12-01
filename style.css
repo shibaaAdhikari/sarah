@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+  background: #E4ECF7;
+}
+
+section {
+    padding-inline: 3.837vw;
+}
+
+.intro__ttl {
+    color: #000;
+    text-align: center;
+    font-size: 3.837vw;
+    font-weight: 600;
+    line-height: 5.755vw;
+    letter-spacing: 3.2px;
+    margin-block: 0px 40px;
+
+}
+
+.introduction__wrapper {
+    background-color: #fff;
+    padding-block: 9.592vw;
+    padding-inline: 3.837vw;
+}
+
+.accordion {
+    padding: 4.796vw;
+    border-radius: 20px;
+    background: #F4F9FF;
+    overflow: hidden;
+}
+
+.accordion-content {
+    height: 100px;
+    overflow: hidden;
+    transition: height 0.3s ease;
+}
+
+.accordion-content.expanded {
+    height: auto;
+}
+
+.accordian__buttonwrap {
+    margin-top: 4.796vw;
+}
+
+.c-btn-primary {
+    position: relative;
+    max-width: 230px;
+    height: 60px;
+    width: 100%;
+    margin-inline: auto;
+    border-radius: 30px;
+    background: #9FB0D7;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+}
+
+.c-btn-primary .txt {
+    color: #FFF;
+    font-size: 1.679vw;
+    font-weight: 600;
+    line-height: 2.518vw;
+}
+
+.c-btn-primary .icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.c-btn-primary .icon.active {
+    display: none;
+}
+
+.c-btn-primary.active .icon {
+    display: none;
+}
+
+.c-btn-primary.active .icon.active {
+    display: inline-block;
+}
+
+.accordion__content-txt {
+    color: #000;
+    font-family: "Noto Sans";
+    font-size: 1.679vw;
+    font-weight: 400;
+    line-height: 2.518vw;
+}
+
+.card__number {
+    color: #26499D;
+    border-bottom: 4px solid #26499D;
+    text-align: center;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 9.712vw;
+    font-weight: 500;
+    line-height: 9.712vw;
+    letter-spacing: 0.777vw;
+    margin: 0;
+}
+
+.card__title {
+    color: #000;
+    font-size: 2.638vw;
+    font-weight: 600;
+    line-height: 150%;
+    margin: 0;
+}
+
+.card {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.card__header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 31px;
+}
+
+.card__point {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+}
+
+.card__point-label {
+    color: #FFF;
+    font-family: "Noto Sans";
+    font-size: 1.439vw;
+    font-weight: 500;
+    line-height: 2.158vw;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #26499D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.card__point-text {
+    color: #000;
+    font-family: "Noto Sans";
+    font-size: 1.918vw;
+    font-weight: 600;
+    line-height: 3.237vw;
+}
+
+.steps__wrapper{
+    background: #E4ECF7;
+    padding: 70px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4.796vw;
+}
